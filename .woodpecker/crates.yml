@@ -3,7 +3,7 @@ when:
 
 steps:
   - name: crates
-    image: cargo
+    image: afnia/cargo
     environment:
       CARGO_REGISTRY_TOKEN:
         from_secret: CARGO_REGISTRY_TOKEN
