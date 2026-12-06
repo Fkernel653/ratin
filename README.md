@@ -252,6 +252,6 @@ ratin/
 | [ratatui](https://github.com/ratatui-org/ratatui)      | TUI framework   | [MIT](https://github.com/ratatui/ratatui/blob/main/LICENSE)          |
 | [crossterm](https://github.com/crossterm-rs/crossterm) | Terminal events | [MIT](https://github.com/crossterm-rs/crossterm/blob/master/LICENSE) |
 
-**Author:** [Fkernel653](https://codeberg.org/Fkernel653)
+**Author:** [Codeberg](https://codeberg.org/Fkernel653) • [GitHub](https://github.com/Fkernel653)
 
-**Project:** [Codeberg](https://codeberg.org/Fkernel653/ratin) • [Crates.io](https://crates.io/crates/ratin) • [Docs.rs](https://docs.rs/ratin)
+**Project:** [Codeberg](https://codeberg.org/Fkernel653/ratin.git) • [GitHub](https://github.com/Fkernel653/ratin.git) • [Crates.io](https://crates.io/crates/ratin) • [Docs.rs](https://docs.rs/ratin)
